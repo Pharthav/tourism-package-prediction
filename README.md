@@ -36,4 +36,4 @@ streamlit run tourism_project/deployment/app.py
 ```
 
 ## Live app
-TODO(Pharthav): add the Streamlit Community Cloud URL after deployment.
+https://tourism-package-prediction-pharthav.streamlit.app
